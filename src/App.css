@@ -1,0 +1,111 @@
+/* Main container */
+.main {
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2% 4%;
+  gap: 2rem;
+  box-sizing: border-box;
+}
+
+/* Assistant image */
+#Shifra {
+  max-height: 60vh;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Gradient name text */
+span {
+  background: linear-gradient(to right, rgb(34, 221, 231), rgb(237, 4, 125));
+  font-size: clamp(1.2rem, 2.5vw, 2.5rem); /* scales with screen size */
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  text-align: center;
+  margin: 1rem 0;
+}
+
+/* Microphone button */
+button {
+  width: clamp(150px, 50vw, 220px); /* flexible width */
+  height: clamp(40px, 6vh, 60px);
+  display: flex;
+  gap: 0.8em;
+  align-items: center;
+  justify-content: center;
+  font-size: clamp(0.85rem, 1vw, 1.1rem);
+  border-radius: 50px;
+  border: none;
+  background-color: rgb(79, 224, 234);
+  box-shadow: 0 0 20px rgb(79, 224, 234);
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: rgb(65, 200, 210);
+}
+
+/* Listening GIF */
+#speak {
+  width: clamp(50px, 15vw, 80px);
+  height: auto;
+}
+
+/* Prompt text */
+p {
+  font-size: clamp(0.9rem, 1.2vw, 1.2rem);
+  color: white;
+  text-align: center;
+  padding: 0 5%;
+  word-wrap: break-word;
+}
+
+/* Response container */
+.response {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* AI response GIF */
+#aigif {
+  width: clamp(150px, 60vw, 300px);
+  height: auto;
+  object-fit: contain;
+}
+
+/* Media query for extra small screens */
+@media screen and (max-width: 480px) {
+  span {
+    font-size: clamp(1rem, 4vw, 1.5rem);
+  }
+
+  button {
+    width: 80%;
+    font-size: clamp(0.8rem, 3vw, 1rem);
+  }
+
+  p {
+    font-size: clamp(0.8rem, 3.5vw, 1rem);
+    padding: 0 10px;
+  }
+
+  #Shifra {
+    max-height: 50vh;
+  }
+
+  #aigif {
+    width: 80%;
+  }
+}
